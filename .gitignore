@@ -1,0 +1,12 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Out directory
+out/
+
+# IDE files
+.idea/
+*.iml
